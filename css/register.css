@@ -47,6 +47,12 @@ button:hover {
     background: #1d4ed8;
 }
 
+.password-hint {
+    margin: 8px 0 0;
+    color: #555;
+    font-size: 0.9rem;
+}
+
 a {
     color: #2563eb;
 }
