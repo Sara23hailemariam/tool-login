@@ -24,13 +24,17 @@
 
             <label>Password</label>
             <input type="password" id="password"
-                   placeholder="Enter password" required>
+                   placeholder="Enter password" minlength="8"
+                   aria-describedby="passwordHint" required>
 
             <label>Confirm Password</label>
             <input type="password" id="confirmPassword"
                    placeholder="Confirm password" required>
 
             <button type="submit">Register</button>
+            <p id="passwordHint" class="password-hint">
+                Password must contain at least 8 characters.
+            </p>
         </form>
 
         <p>Already have an account?
