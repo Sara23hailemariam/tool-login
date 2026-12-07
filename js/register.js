@@ -1,6 +1,6 @@
 const form = document.getElementById("registerForm");
 
-form.addEventListener("submit", function(event) {
+form.addEventListener("submit", async function(event) {
     event.preventDefault();
 
     const name = document.getElementById("fullname").value.trim();
@@ -25,5 +25,12 @@ form.addEventListener("submit", function(event) {
         return;
     }
 
-    alert("Registration form validated successfully!");
+    const result = await Auth.saveUser({ name: name, email: email, password: password });
+
+    if (!result.ok) {
+        alert(result.error);
+        return;
+    }
+
+    window.location.href = "login.html?registered=1";
 });

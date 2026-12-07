@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+    <script src="js/auth.js"></script>
+    <script>Auth.requireLogin("login.html");</script>
+
+    <div class="login-container dashboard">
+        <h2>Welcome, <span id="userName"></span></h2>
+        <p>You are logged in as <strong id="userEmail"></strong></p>
+        <button type="button" id="logoutButton">Logout</button>
+    </div>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>dashboard.html
